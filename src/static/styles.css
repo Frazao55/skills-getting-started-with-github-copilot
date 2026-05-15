@@ -63,6 +63,12 @@ section h3 {
   border: 1px solid #ddd;
   border-radius: 5px;
   background-color: #f9f9f9;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.activity-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(26, 35, 126, 0.15);
 }
 
 .activity-card h4 {
@@ -72,6 +78,77 @@ section h3 {
 
 .activity-card p {
   margin-bottom: 8px;
+}
+
+.participants-section {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  background: linear-gradient(180deg, #eef3ff 0%, #f7f9ff 100%);
+  border: 1px solid #d8e0ff;
+}
+
+.participants-title {
+  margin-bottom: 6px;
+  color: #1a237e;
+  font-size: 0.95rem;
+}
+
+.participants-list {
+  margin: 0;
+  padding-left: 0;
+  list-style: none;
+}
+
+.participant-item {
+  margin-bottom: 6px;
+  padding: 6px 8px;
+  border-radius: 5px;
+  background-color: #ffffff;
+  border: 1px solid #e1e8ff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.participant-item:last-child {
+  margin-bottom: 0;
+}
+
+.participant-email {
+  color: #24314d;
+  word-break: break-word;
+}
+
+.remove-participant-btn {
+  border: none;
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 999px;
+  background-color: #ffe7eb;
+  color: #b71c1c;
+  font-size: 1.1rem;
+  line-height: 1;
+  font-weight: bold;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.remove-participant-btn:hover {
+  background-color: #ffd3db;
+  transform: scale(1.06);
+}
+
+.no-participants {
+  margin-bottom: 0;
+  color: #5f6b87;
+  font-style: italic;
 }
 
 .form-group {
